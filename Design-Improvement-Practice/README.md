@@ -1,4 +1,4 @@
-# Design improvement
+# Design improvement through projects
 
 This folder contains OOP practices focusing on improving design, structure, readability, and maintainability.
 
